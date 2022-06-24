@@ -1,0 +1,102 @@
+Welcome to the matrEx wiki!
+
+<pre><code>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width" />
+  <title>0x123s</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app"></div>
+  
+                              
+  <script src="img/babel.min.js"></script>
+  <script src="img/react.min.js"></script>
+  <script src="img/react-dom.min.js"></script>
+  <script src="script.js" type="text/babel"></script>
+
+<body class="body">
+
+
+<section class="first-screen">
+    <!-- header -->
+
+    <header class="header">
+        <div class="container-info">
+            <div class="container-header">
+                <a href="#" class="container-logo">
+                    <div class="logo">
+                      
+                    </div>
+                </a>
+                <div class="header-contacts">
+                    <div class="container-btn-contacts">
+                        <button type="button" class="btn-contact connect" id="connectBtn">
+                            <span id="buttonConnectContent">Connect</span>
+                        </button>
+
+                    </div>
+
+                    <ul class="contact-list">
+                      <li class="item-list ">
+
+                              <a href="https://t.me/bnbmatrix2">
+                        <img src="image/telegram.png" target="_blank" class="img/0x123s.jpg"></a>
+                    </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="container-first-screen">
+        <div class="container-info">
+            <div class="container-info-screen">
+                <div class="screen-block">
+                    <div class="text-container">
+                        <h1 class="main-title">
+                            Stable & Profitable
+                            Yield Farming Dapp on
+                            <span>Binance Smart Chain</span>
+                        </h1>
+                        <p class="sub-title-main">
+                            From 7.8 to <span>17% Daily ROI</span>
+                            <br><span>5 Levels</span> of Referral Rewards
+                        </p>
+                        <button type="button" class="pink-btn mobile-block" id="depositRouterButton">
+                            Deposit
+                        </button>
+                    </div>
+                </div>
+                <div class="screen-block right-screen">
+                    <div class="container-result">
+                        <div class="block-result">
+                            <p class="result" id="totalCurrencyInvested">0</p>
+                            <div class="sub-text-result">
+                                <span>Total</span>
+                                <span class="pink-text">BNB</span>
+                                <span class="bold-text">Invested</span>
+                            </div>
+                        </div>
+                        <div class="block-result">
+                            <p class="result" id="totalReferralReward">0</p>
+                            <div class="sub-text-result">
+                                 <span>Total Referral</span>
+                                 <span class="pink-text">BNB</span>
+                                <span class="bold-text">Reward</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+</html>
+
+</code></pre>
